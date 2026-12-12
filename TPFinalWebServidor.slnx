@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Customer/">
+    <Project Path="Customer.Api/Customer.Api.csproj" Id="7720a4a1-b803-4db4-96ed-b0c5eb19bb79" />
+    <Project Path="Customer.Application/Customer.Application.csproj" Id="f4ef2787-384d-4430-b30b-9bf5bdee7b17" />
+    <Project Path="Customer.Domain/Customer.Domain.csproj" Id="0e1f199e-8b6b-44f2-a3df-a6c5ca38fa0c" />
+    <Project Path="Customer.Infrastructure/Customer.Infrastructure.csproj" Id="3fe07695-b386-4720-9aed-4c64fb428af0" />
+  </Folder>
+  <Folder Name="/Order/">
+    <Project Path="Order.Api/Order.Api.csproj" Id="b9b9906a-9839-4d07-ac5a-4699413ff86f" />
+    <Project Path="Order.Application/Order.Application.csproj" Id="1e9f93d9-2b7c-4828-90ae-194a99d571da" />
+    <Project Path="Order.Domain/Order.Domain.csproj" Id="50714634-aa29-4ef4-9e52-d787dc5d51ec" />
+    <Project Path="Order.Infrastructure/Order.Infrastructure.csproj" Id="b42b5043-0bd5-4ff2-b4cb-4bc9470ce943" />
+  </Folder>
+  <Folder Name="/Product/">
+    <Project Path="Product.api/Product.Api.csproj" />
+    <Project Path="Product.Application/Product.Application.csproj" />
+    <Project Path="Product.Domain/Product.Domain.csproj" />
+    <Project Path="Product.Infrastructure/Product.Infrastructure.csproj" />
+  </Folder>
+</Solution>
